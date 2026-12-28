@@ -1,0 +1,4 @@
+{
+ "dados": "{\"v\":1,\"app\":\"android\",\"versao\":\"2.4.0\",\"url\":\"https://github.com/Thomaz-Honorato-Development/cineclube-downloads/releases/download/android-v2.4.0/Cineclube-Android-2.4.0.apk\",\"sha256\":\"fc45f22ad88c8a57cd86f729a667f1cccd22e05babcece9806fbb3534291abb8\",\"tamanho\":369807,\"novidades\":[\"O Cineclube agora avisa e baixa versões novas sozinho.\",\"Na primeira atualização, autorize o Cineclube a instalar apps. Depois, é só confirmar cada uma.\",\"Você pode desligar a busca em Ajustes, em Atualizações.\",\"Os termos mudaram, então o app pede o aceite ao abrir.\",\"Entra nas mesmas salas da 2.3.\"],\"em\":\"2026-12-28\"}",
+ "assinatura": "GUYr9OKx1-lHA2PgEVAOpAlh_ELG-ziTZ8pnf66n8IfpdyNHpbSas5xJpGip-VU_-gkSBYGfaxABTd6T5DpPAg"
+}
